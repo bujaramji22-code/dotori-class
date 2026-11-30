@@ -105,6 +105,25 @@ body{font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFo
 /* Keep mobile text together by meaning, not by character count. */
 .mobile-break{display:none}.phrase{display:inline-block;max-width:100%}.benefits-included{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 18px}.benefits-included>span{display:inline-block}.benefits-included>span+span:before{content:"·";margin-right:18px}.lesson-detail{display:block;margin-top:4px}
 @media(max-width:760px){.mobile-break{display:block}.week h3,.challenge-benefit h3,.section-head h2{text-wrap:balance}.challenge-benefit p,.lesson-points li{text-wrap:pretty}.challenge-benefit p+p{margin-top:16px}.benefits-included{flex-direction:column;align-items:center;gap:5px;line-height:1.65}.benefits-included>span+span:before{content:none}.curriculum .lesson-points li{margin-bottom:12px;line-height:1.75}.lesson-detail{margin-top:5px;font-size:.94em}.week h3{line-height:1.5}}
+
+/* Mobile type scale: compact headings and comfortably readable body copy. */
+@media(max-width:760px){
+body{font-size:15px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.section-head h2,.origin-story h2,.review-heading h2,.instagram-heading h2,.closing h2{font-size:26px;line-height:1.4;letter-spacing:-.7px}
+.hero-centered h1{font-size:30px;line-height:1.38;letter-spacing:-1px}
+.section .eyebrow,.benefit-number{font-size:12px;line-height:1.5;letter-spacing:.4px}
+.section .intro{font-size:15px;line-height:1.75}
+.challenge-benefit h3,.week h3{font-size:20px;line-height:1.5;letter-spacing:-.5px;margin-bottom:12px}
+.challenge-benefit p,.curriculum .lesson-points,.origin-copy p,.origin-invitation p,.participation-grid article p{font-size:15px;line-height:1.75}
+.curriculum .lesson-points li{line-height:1.75;margin-bottom:10px}.curriculum .lesson-detail{font-size:14px;line-height:1.7}
+.week-label{font-size:12px}.week-label strong{font-size:24px}.week-label time{font-size:12px;white-space:nowrap}
+.benefits-included{font-size:14px;line-height:1.65}.challenge-benefit{padding:22px}.challenge-benefit p+p{margin-top:14px}
+.concern-card p{font-size:15px;line-height:1.7}.concern-invite p:first-child{font-size:20px;line-height:1.6}.concern-invite p:last-child{font-size:15px;line-height:1.75}
+.origin-invitation h3{font-size:21px;line-height:1.5}.mentor-card p,.mentor-card li{font-size:15px;line-height:1.75}
+.participation-grid article h3,.outcome h3{font-size:19px;line-height:1.5}.outcome p{font-size:15px;line-height:1.75}
+.enroll-card h2{font-size:26px;line-height:1.4;letter-spacing:-.7px}.enroll-sub,.closing p{font-size:15px;line-height:1.75}
+}
+@media(max-width:360px){.hero-centered h1{font-size:28px}.section-head h2,.origin-story h2,.review-heading h2,.instagram-heading h2,.closing h2{font-size:24px}.week h3,.challenge-benefit h3{font-size:19px}}
 </style>
 </head>
 <body>
