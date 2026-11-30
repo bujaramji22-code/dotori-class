@@ -124,6 +124,17 @@ body{font-size:15px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .enroll-card h2{font-size:26px;line-height:1.4;letter-spacing:-.7px}.enroll-sub,.closing p{font-size:15px;line-height:1.75}
 }
 @media(max-width:360px){.hero-centered h1{font-size:28px}.section-head h2,.origin-story h2,.review-heading h2,.instagram-heading h2,.closing h2{font-size:24px}.week h3,.challenge-benefit h3{font-size:19px}}
+
+/* Compact two-line mobile signup bar. */
+@media(max-width:760px){
+.mobile-bar{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));background:#fffdf9;border-top:1px solid #e6dccd;box-shadow:0 -5px 20px rgba(60,40,24,.05)}
+.mobile-bar>.mobile-bar-info{flex:1;min-width:0;max-width:none;line-height:1.5;text-align:left}
+.mobile-bar-info strong{font-size:13px;line-height:1.5;letter-spacing:-.4px;font-weight:800;white-space:nowrap}
+.mobile-bar-info>span{display:block;margin-top:4px;font-size:12px;line-height:1.5;color:var(--muted);font-weight:500;white-space:nowrap}
+.mobile-bar a{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:12px 18px;border-radius:999px;background:linear-gradient(180deg,#a4734d,#80502d);color:#fffdf7;font-size:14px;line-height:1.4;font-weight:750;white-space:nowrap;box-shadow:0 5px 12px rgba(128,80,45,.15)}
+body{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
+}
+@media(max-width:360px){.mobile-bar{gap:8px;padding-left:12px;padding-right:12px}.mobile-bar-info strong{font-size:12px}.mobile-bar-info>span{font-size:11px}.mobile-bar a{font-size:13px;padding:12px}}
 </style>
 </head>
 <body>
@@ -177,7 +188,7 @@ body{font-size:15px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 <details><summary>참가 취소·중도 종료 안내</summary><p>참가 취소·중도 종료 및 지각 제출 등 예외 처리 기준은 모집 시작 전에 별도로 안내할 예정입니다.</p></details>
 </div></div></section>
 <section class="closing"><h2>부자람지와 함께 겨울나기</h2><p>종잣돈부터 투자 기초, 돈습관까지<br>함께 시작해요.</p><p class="closing-date">2026. 12. 7. 시작 · 선착순 10명</p><a class="button" href="#apply">1기 신청하기</a></section>
-</main><footer><div class="wrap"><p class="footer-brand">부자람지 재테크 아카데미 · 도토리반</p><p class="profile-link"><a href="https://www.instagram.com/buja.ramji/" target="_blank" rel="noopener noreferrer">부자람지 인스타그램 · @buja.ramji <span class="small">(새 창)</span></a></p><p>본 챌린지는 재테크 및 자산관리 교육을 위한 과정입니다. 특정 금융상품이나 종목의 매수·매도를 권유하거나 투자 수익을 보장하지 않습니다. 소개된 자산 형성 경험은 개인의 사례이며, 참여자의 투자 결과를 의미하지 않습니다.</p><p>© 2026 부자람지 재테크 아카데미</p></div></footer><div class="mobile-bar"><div>참여비 3만원 · 과제 완료 시 보증금 100% 환급<strong>도토리반 1기 모집중 · 선착순 10명</strong></div><a href="#apply">1기 신청하기</a></div>
+</main><footer><div class="wrap"><p class="footer-brand">부자람지 재테크 아카데미 · 도토리반</p><p class="profile-link"><a href="https://www.instagram.com/buja.ramji/" target="_blank" rel="noopener noreferrer">부자람지 인스타그램 · @buja.ramji <span class="small">(새 창)</span></a></p><p>본 챌린지는 재테크 및 자산관리 교육을 위한 과정입니다. 특정 금융상품이나 종목의 매수·매도를 권유하거나 투자 수익을 보장하지 않습니다. 소개된 자산 형성 경험은 개인의 사례이며, 참여자의 투자 결과를 의미하지 않습니다.</p><p>© 2026 부자람지 재테크 아카데미</p></div></footer><div class="mobile-bar" aria-label="챌린지 신청"><div class="mobile-bar-info"><strong>보증금 3만원 · 선착순 10명</strong><span>과제 완료 시 100% 환급</span></div><a href="#apply">1기 신청하기</a></div>
 <dialog class="photo-viewer" aria-labelledby="photo-title"><header><h3 id="photo-title">강연 현장</h3><button type="button" class="photo-close" aria-label="사진 닫기">닫기</button></header><img alt=""></dialog>
 <script>
 const photoViewer = document.querySelector('.photo-viewer');
